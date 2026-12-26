@@ -1,0 +1,25 @@
+# Read-only reference clone of python-pptx (see docs/design.md)
+.reference/
+
+# Local agent scratch
+.superpowers/
+
+# Go build output
+*.exe
+*.test
+*.out
+/bin/
+
+# Editor / OS
+.DS_Store
+
+# Presentations are never committed, so no real deck can slip in. The one
+# exception is the default template, copied unchanged from python-pptx.
+*.pptx
+*.pptm
+*.potx
+*.potm
+*.ppsx
+*.ppsm
+*.ppt
+!/templates/default.pptx
